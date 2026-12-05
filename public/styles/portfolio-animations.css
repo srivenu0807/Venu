@@ -2048,6 +2048,30 @@ div[id] {
   color: #0084FF;
 }
 
+/* Professional Headline Beneath Name */
+.hero-role-headline {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  margin: 0.85rem 0 0 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(0.95rem, 3.8vw, 1.15rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #3da5ff;
+  line-height: 1.3;
+  text-align: left;
+}
+
+@media (min-width: 1024px) {
+  .hero-role-headline {
+    max-width: 480px;
+    margin-top: 1.15rem;
+    font-size: clamp(1.05rem, 1.25vw, 1.25rem);
+    letter-spacing: 0.05em;
+  }
+}
+
 /* Lower Content (Underneath PUDUVAYILA on Desktop / Below Character on Mobile) */
 .hero-lower-left-content {
   margin-top: 1.25rem;
@@ -2062,25 +2086,29 @@ div[id] {
 
 @media (min-width: 1024px) {
   .hero-lower-left-content {
-    margin-top: 1.5rem;
+    margin-top: 0.75rem;
     max-width: 480px;
     align-items: flex-start;
   }
 }
 
 .hero-editorial-desc {
-  font-size: clamp(0.85rem, 3.6vw, 0.95rem);
-  line-height: 1.55;
-  color: rgba(244, 241, 234, 0.78);
+  font-size: clamp(0.875rem, 3.6vw, 0.96rem);
+  line-height: 1.6;
+  color: rgba(244, 241, 234, 0.82);
   font-weight: 300;
   margin: 0;
+  max-width: 42ch;
+  padding: 0 0.25rem;
   text-align: center;
 }
 
 @media (min-width: 1024px) {
   .hero-editorial-desc {
-    font-size: clamp(0.85rem, 1vw, 0.96rem);
+    font-size: clamp(0.88rem, 1.02vw, 0.98rem);
     line-height: 1.6;
+    max-width: 46ch;
+    padding: 0;
     text-align: left;
   }
 }
