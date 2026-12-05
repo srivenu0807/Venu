@@ -469,23 +469,17 @@
       title: 'MAYNU CLINICS',
       type: 'WEBSITE DESIGN',
       number: '01',
-      color: '#168BFF',
+      domain: 'maynuclinics.com',
       role: 'Web Design & WordPress Development',
-      tools: 'WordPress · Elementor · Figma · UI/UX Design · Responsive Web Design',
-      summary: 'A modern healthcare website designed to create a clean, trustworthy and responsive digital experience.',
-      overview: 'Maynu Clinics needed a patient-focused healthcare website designed to establish digital credibility, showcase comprehensive clinical specialties, and facilitate rapid online appointment bookings. The project involved complete visual design, intuitive information architecture, and a responsive WordPress implementation tailored for clear medical discovery.',
-      objective: 'Create an approachable, highly credible digital portal that presents medical treatments clearly, simplifies doctor discovery, and reduces friction for patients scheduling appointments.',
-      designApproach: 'Implemented a clean, trust-inspiring visual hierarchy with high contrast, calm medical color tones, accessible typography, and strategically positioned call-to-action touchpoints across all service pages.',
+      tools: 'WordPress · Elementor · Responsive Web Design',
+      summary: 'Skin, hair, and wellness clinic website designed for clear treatment discovery and direct appointment booking.',
+      designChallenge: 'Organize multiple dermatology, hair, and wellness treatments into a calm, clinical hierarchy where patients can immediately identify services, reach the clinic phone number, and book an appointment from the hero fold.',
       keyFeatures: [
-        'Streamlined Online Appointment Request Flow',
-        'Comprehensive Medical Specialties & Treatment Catalog',
-        'Doctor Profiles with Qualifications & Clinical Focus',
-        'Interactive Clinic Location & Contact Integration'
+        'Dedicated Skin, Hair, and Body & Wellness navigation dropdowns',
+        'Dual hero CTAs (Make an Appointment and Meet Our Experts)',
+        'Prominent clinic phone contact (+91 9000011244) in the header'
       ],
-      responsiveDesign: 'Engineered with a mobile-first philosophy to ensure patients on smartphones and tablets experience rapid load times, touch-friendly appointment booking, and crisp typography across all viewport sizes.',
-      outcome: 'The completed website delivers an intuitive, reassuring experience for patients, providing clear service pathways and significantly simplifying appointment inquiry workflows.',
-      image: './images/maynu-clinics.jpg',
-      imageWebp: './images/maynu-clinics.webp',
+      image: './images/projects/maynu-clinics.webp',
       liveUrl: 'https://maynuclinics.com/',
       nextId: 'psychic-mahayogi',
       nextTitle: 'PSYCHIC MAHAYOGI'
@@ -495,29 +489,18 @@
       title: 'PSYCHIC MAHAYOGI',
       type: 'WEBSITE DESIGN',
       number: '02',
-      color: '#168BFF',
-      role: 'UI/UX Design & Consultation Web Development',
-      tools: 'UI/UX Design · Zodiac Motion · Horoscope Selector · WhatsApp Integration · Responsive Web Design',
-      summary: 'An immersive Vedic astrology and spiritual consultation website featuring an animated zodiac hero, horoscope selector, and instant WhatsApp booking.',
-      overview: 'Psychic Mahayogi required a distinctive digital presence for Vedic astrology, horoscope readings, Kundli analysis, relationship guidance, and spiritual healing. The site pairs an atmospheric celestial presentation with intuitive sign selection and direct WhatsApp consultation booking.',
-      objective: 'Captivate visitors from the first fold with an animated zodiac hero, simplify horoscope and service discovery, and convert inquiries directly through one-tap WhatsApp booking.',
-      designApproach: 'Designed a dark, celestial-inspired visual hierarchy anchored by an animated zodiac wheel hero, clear horoscope selector controls, and high-visibility WhatsApp booking CTAs across every consultation section.',
+      domain: 'psychicmahayogi.com',
+      role: 'Web Design & WordPress Development',
+      tools: 'WordPress · Elementor · Responsive Web Design',
+      summary: 'Vedic astrology and spiritual healing website featuring an animated zodiac hero, service marquee, and direct WhatsApp consultation booking.',
+      designChallenge: 'Present traditional Vedic astrology, psychic readings, and spiritual healing services in an accessible layout that guides visitors straight from service discovery to immediate consultation booking.',
       keyFeatures: [
-        'Animated Zodiac Hero with Celestial Motion',
-        'Interactive Horoscope Selector for Sign-Based Discovery',
-        'One-Tap WhatsApp Booking & Direct Consultation Flow',
-        'Dedicated Service Sections for Readings & Spiritual Healing'
+        'Animated zodiac and chakra hero paired with Book a Consultation & Explore Our Services CTAs',
+        'Horizontal marquee highlights for services and British Columbia service locations',
+        'Persistent Call Now, WhatsApp, and Enquire floating action dock'
       ],
-      responsiveDesign: 'Built for smooth mobile and desktop viewing so the animated zodiac hero, horoscope selector controls, and WhatsApp booking buttons remain responsive and effortless to tap on smartphones.',
-      outcome: 'A visually engaging astrology portal that guides visitors from interactive zodiac exploration straight into confirmed WhatsApp consultation bookings.',
-      cover: {
-        tag: '02 · VEDIC ASTROLOGY',
-        domain: 'psychicmahayogi.com',
-        title: 'PSYCHIC MAHAYOGI',
-        subtitle: 'Animated zodiac hero, interactive horoscope selector, and direct WhatsApp consultation booking.',
-        footerLeft: 'SPIRITUAL GUIDANCE',
-        footerRight: 'ASTROLOGY PORTAL'
-      },
+      image: './images/projects/psychic-mahayogi.webp',
+      mobileImage: './images/projects/psychic-mahayogi-mobile.webp',
       liveUrl: 'https://psychicmahayogi.com/',
       nextId: 'onclick-digital',
       nextTitle: 'ONCLICK DIGITAL MARKETING'
@@ -527,23 +510,17 @@
       title: 'ONCLICK DIGITAL MARKETING',
       type: 'WEBSITE REDESIGN',
       number: '03',
-      color: '#168BFF',
-      role: 'Web Design & Agency Brand Redesign',
-      tools: 'WordPress · Elementor · Figma · UI/UX Design · CSS',
-      summary: 'A bold, high-impact agency redesign focused on modern aesthetics, interactive case studies, and lead generation.',
-      overview: 'OnClick Digital Marketing is a full-service agency requiring a digital presence that reflects modern creative and technical excellence. The project involved reimagining the brand’s digital identity, creating dynamic service presentations for SEO, PPC, and Web Development, and engineering conversion-oriented landing page funnels.',
-      objective: 'Modernize the agency’s online identity, articulate diverse marketing capabilities with high visual impact, and increase inbound inquiry conversions from prospective business clients.',
-      designApproach: 'Utilized a sleek, dark-mode design system with electric accents, engaging micro-interactions, bold editorial typography, and clear client proof-points to communicate industry authority.',
+      domain: 'onclickdigitalmarketing.com',
+      role: 'Web Design & WordPress Redesign',
+      tools: 'WordPress · Elementor · Responsive Web Design',
+      summary: 'Digital marketing academy and services website structured around practical training programs, student resources, and demo booking.',
+      designChallenge: 'Balance training course discovery with agency service offerings and multi-campus contact details in Hyderabad without crowding the above-the-fold hero.',
       keyFeatures: [
-        'Interactive Marketing Solutions & Service Showcase',
-        'Structured Case Study Presentation Layouts',
-        'High-Conversion Consultation & Inquiry Funnels',
-        'Performance-Optimized Responsive Component Architecture'
+        'Structured header navigation spanning Courses, Services, Student Corner, and Hire From Us',
+        'Hero showcase with Explore Courses and Book a Free Demo calls to action',
+        'Persistent New Batches and WhatsApp Channel quick-access triggers'
       ],
-      responsiveDesign: 'Built using adaptive CSS grids and flexible typography so that complex service tables and portfolio visuals render flawlessly on mobile, tablet, and widescreen desktop monitors.',
-      outcome: 'A modern, high-energy agency website that commands attention, showcases technical capability, and provides a clear pathway for client inquiries.',
-      image: './images/onclick-digital.jpg',
-      imageWebp: './images/onclick-digital.webp',
+      image: './images/projects/onclick-digital.webp',
       liveUrl: 'https://onclickdigitalmarketing.com/',
       nextId: 'psychic-astrologer-vijay',
       nextTitle: 'PSYCHIC ASTROLOGER VIJAY'
@@ -553,29 +530,18 @@
       title: 'PSYCHIC ASTROLOGER VIJAY',
       type: 'WEBSITE DESIGN',
       number: '04',
-      color: '#168BFF',
-      role: 'UI/UX Design & Consultation Website',
-      tools: 'UI/UX Design · Interactive Zodiac Cards · Enquiry & WhatsApp Flows · Responsive Web Design',
-      summary: 'A credibility-driven astrology consultation platform highlighting the practitioner profile, recognition, interactive zodiac cards, and separate enquiry and WhatsApp actions.',
-      overview: 'Psychic Astrologer Vijay offers Vedic astrology, psychic readings, tarot, palm reading, and spiritual guidance. The website was designed to foreground practitioner credibility while letting visitors explore zodiac signs interactively and choose their preferred contact channel.',
-      objective: 'Build personal trust through a clear practitioner profile and recognition section, encourage exploration with interactive zodiac cards, and keep formal enquiries separate from instant WhatsApp outreach.',
-      designApproach: 'Structured an authoritative layout combining a prominent practitioner profile and recognition showcase with interactive zodiac cards and clearly separated Enquiry and WhatsApp action buttons.',
+      domain: 'psychicastrologervijay.com',
+      role: 'Web Design & WordPress Development',
+      tools: 'WordPress · Elementor · Responsive Web Design',
+      summary: 'Spiritual guidance and astrology consultation website with a full-bleed zodiac wheel hero and separate enquiry and WhatsApp paths.',
+      designChallenge: 'Build immediate visitor trust around a Sydney-based spiritual practitioner while keeping formal enquiries distinct from instant phone and WhatsApp outreach.',
       keyFeatures: [
-        'Dedicated Practitioner Profile & Experience Overview',
-        'Recognition Section Highlighting Awards & Client Trust',
-        'Interactive Zodiac Cards for Sign-Level Exploration',
-        'Separate Enquiry Form & Direct WhatsApp Action Flows'
+        'Celestial zodiac wheel hero with Book via WhatsApp and Explore Our Services buttons',
+        'Dedicated Enquiry Now header CTA alongside floating Call Now, WhatsApp, and Enquire controls',
+        'Service ticker and trust cards highlighting Private Consultations and Personalised Guidance'
       ],
-      responsiveDesign: 'Engineered with responsive card grids and clear touch spacing so interactive zodiac cards, recognition highlights, and separate enquiry/WhatsApp buttons work seamlessly across mobile and desktop.',
-      outcome: 'A trustworthy, well-organized spiritual advisory website that highlights practitioner authority and gives prospective clients clear, separate enquiry and WhatsApp contact paths.',
-      cover: {
-        tag: '04 · SPIRITUAL ADVISORY',
-        domain: 'psychicastrologervijay.com',
-        title: 'PSYCHIC ASTROLOGER VIJAY',
-        subtitle: 'Practitioner profile, recognition showcase, interactive zodiac cards, and separate enquiry & WhatsApp actions.',
-        footerLeft: 'JYOTISH & TAROT',
-        footerRight: 'CONSULTATION PORTAL'
-      },
+      image: './images/projects/psychic-astrologer-vijay.webp',
+      mobileImage: './images/projects/psychic-astrologer-vijay-mobile.webp',
       liveUrl: 'https://psychicastrologervijay.com/',
       nextId: 'jbk-academy',
       nextTitle: 'JBK ACADEMY'
@@ -585,29 +551,18 @@
       title: 'JBK ACADEMY',
       type: 'WEBSITE REDESIGN',
       number: '05',
-      color: '#168BFF',
-      role: 'Web Design & Main Academy Portal Redesign',
-      tools: 'WordPress · Elementor · UI/UX Design · Course Architecture · Responsive Web Design',
-      summary: 'Main academy web portal featuring structured course categories and intuitive navigation for online learning.',
-      overview: 'JBK Academy required a unified flagship website at jbkacademy.in to present its full catalog of accounting, finance, data analytics, software development, and digital marketing training programs. The redesign organizes courses into clear categories with dedicated navigation for online learning and career pathways.',
-      objective: 'Replace fragmented program discovery with structured course categories and clear navigation for online learning, helping students quickly find relevant certifications and enroll.',
-      designApproach: 'Crafted an accessible educational architecture featuring scannable course category hubs, dedicated online learning navigation menus, program comparison clarity, and direct counseling CTAs.',
+      domain: 'jbkacademy.in',
+      role: 'Web Design & WordPress Redesign',
+      tools: 'WordPress · Elementor · Responsive Web Design',
+      summary: 'Main academy portal organizing Accounting, IT, Data Analytics, SAP, and Digital Marketing tracks with dedicated online learning navigation.',
+      designChallenge: 'Unify diverse job-oriented programs and both classroom and online learning formats under one clear information architecture so prospective learners can reach course tracks quickly.',
       keyFeatures: [
-        'Structured Course Categories Across Finance, Analytics & IT',
-        'Dedicated Navigation Pathways for Online Learning Programs',
-        'Clear Program Overviews & Career-Focused Curriculum Tracks',
-        'Streamlined Demo Session & Counseling Inquiry Flows'
+        'Primary navigation separating Courses, Online Courses, Student Corner, and Jobs',
+        'Category ticker covering Finance, Data Analytics, SAP, Digital Marketing, and Video Editing',
+        'Enquire Now and Explore Courses hero actions with mobile bottom bar for Call, WhatsApp, and Courses'
       ],
-      responsiveDesign: 'Optimized for students browsing on mobile and desktop so course category filters, online learning navigation menus, and enrollment actions stay clear on every screen.',
-      outcome: 'A cohesive main academy portal that streamlines course discovery across disciplines and makes online learning navigation effortless for prospective students.',
-      cover: {
-        tag: '05 · EDTECH & TRAINING',
-        domain: 'jbkacademy.in',
-        title: 'JBK ACADEMY',
-        subtitle: 'Structured course categories and intuitive navigation for online learning across finance, analytics, and software tracks.',
-        footerLeft: 'ONLINE LEARNING',
-        footerRight: 'COURSE CATEGORIES'
-      },
+      image: './images/projects/jbk-academy.webp',
+      mobileImage: './images/projects/jbk-academy-mobile.webp',
       liveUrl: 'https://jbkacademy.in/',
       nextId: 'smake',
       nextTitle: 'SMAKE'
@@ -617,23 +572,18 @@
       title: 'SMAKE',
       type: 'E-COMMERCE WEBSITE',
       number: '06',
-      color: '#168BFF',
+      domain: 'smake.in',
       role: 'E-Commerce Web Design & Development',
-      tools: 'WordPress · WooCommerce · Figma · UI/UX Design · Responsive Web Design',
-      summary: 'A sleek, visual-first e-commerce shopping experience featuring high-impact product showcases and intuitive flows.',
-      overview: 'SMAKE is an online bakery and gourmet storefront offering freshly baked cookies, breads, brownies, cupcakes, and desserts. The objective was to build a visually engaging digital storefront that elevates product presentation, simplifies category browsing, and provides a smooth, frictionless purchasing journey.',
-      objective: 'Create an attractive, brand-aligned e-commerce store that showcases baked goods and desserts with high visual impact and delivers an effortless checkout flow.',
-      designApproach: 'Applied a warm, product-centric aesthetic with rich food photography, clean typography, intuitive category navigation, and smooth add-to-cart interactions for maximum shopping convenience.',
+      tools: 'WordPress · WooCommerce · Responsive Web Design',
+      summary: 'Bakery and gourmet food e-commerce storefront featuring category browsing, product search, and streamlined online ordering.',
+      designChallenge: 'Present freshly baked breads, cupcakes, macarons, millet cookies, brownies, and customized chocolates in a warm visual storefront with quick category discovery and search.',
       keyFeatures: [
-        'High-Resolution Product Showcases & Category Galleries',
-        'Organized Explore-by-Category Browsing (Breads, Cupcakes, Cookies & Desserts)',
-        'Streamlined Shopping Cart & Smooth Checkout Funnel',
-        'Mobile-Optimized Product Search & Navigation Drawer'
+        'Category strip across Breads, Cup Cakes, Macarons, Millet Bread, Muffins, and Desserts',
+        'Header product search bar, account access, and live cart counter',
+        'Visual-first hero banner anchored by a direct Shop Now call to action'
       ],
-      responsiveDesign: 'Engineered for smooth handheld shopping with thumb-friendly touch targets, responsive product grids, and rapid image loading across all mobile devices.',
-      outcome: 'A polished, modern e-commerce storefront that strengthens brand presence and provides customers with an enjoyable, intuitive shopping experience.',
-      image: './images/smake.jpg',
-      imageWebp: './images/smake.webp',
+      image: './images/projects/smake.webp',
+      captureNote: 'Showing existing verified SMAKE storefront preview (fresh live capture pending).',
       liveUrl: 'https://smake.in/',
       nextId: 'jbk-it',
       nextTitle: 'JBK IT TECHNOLOGIES'
@@ -643,23 +593,17 @@
       title: 'JBK IT TECHNOLOGIES',
       type: 'WEBSITE REDESIGN',
       number: '07',
-      color: '#168BFF',
-      role: 'Web Design & Educational Portal Redesign',
-      tools: 'WordPress · Elementor · Figma · UI/UX Design · Responsive Web Design',
-      summary: 'A structured training institute & career education website for JBK Technologies featuring comprehensive course roadmaps.',
-      overview: 'JBK IT Technologies provides specialized professional training in Tally Prime, GST, SAP FICO, and Advanced Accounting. The redesign focused on transforming their portal into a structured, student-friendly platform where learners can explore curriculum details, understand certification paths, and easily register for demo sessions.',
-      objective: 'Streamline course exploration for students and job-seekers, showcase practical training benefits and placement assistance, and make admission counseling inquiries effortless.',
-      designApproach: 'Constructed an intuitive educational hierarchy with clear course categorization, distinct module breakdowns, prominent faculty highlights, and one-click WhatsApp and call consultation triggers.',
+      domain: 'jbkittechnologies.com',
+      role: 'Web Design & WordPress Redesign',
+      tools: 'WordPress · Elementor · Responsive Web Design',
+      summary: 'Multi-branch career training website for Accounting, Tally Prime, GST, Excel, and SAP FICO across Hyderabad centers.',
+      designChallenge: 'Surface branch contact numbers across Ameerpet, Dilsukhnagar, and Mehdipatnam alongside detailed curriculum checklists without overwhelming first-time students.',
       keyFeatures: [
-        'Comprehensive Training Course Roadmaps & Module Syllabi',
-        'Student Success Reviews & 100% Placement Guidance Showcase',
-        'Instant Demo Booking & Direct Inquiry Forms',
-        'Branch Contact Details & Verification Assistance'
+        'Top branch bar displaying Ameerpet, Dilsukhnagar, and Mehdipatnam phone numbers plus WhatsApp CTA',
+        'Hero module checklist covering Accounting Fundamentals, Tally Prime & GST, Excel, and SAP FICO',
+        'Course highlights strip paired with Google rating, student count, and placement support blocks'
       ],
-      responsiveDesign: 'Optimized specifically for mobile-first student traffic with fast-loading course sheets, clear syllabus accordions, and frictionless contact actions on mobile screens.',
-      outcome: 'A clear, professional educational website that builds learner confidence and significantly simplifies the enrollment and counseling process.',
-      image: './images/jbk-it.jpg',
-      imageWebp: './images/jbk-it.webp',
+      image: './images/projects/jbk-it.webp',
       liveUrl: 'https://jbkittechnologies.com/',
       nextId: 'maac-kphb',
       nextTitle: 'MAAC KPHB'
@@ -669,23 +613,18 @@
       title: 'MAAC KPHB',
       type: 'WEBSITE REDESIGN',
       number: '08',
-      color: '#168BFF',
-      role: 'Web Design & UI/UX Redesign',
-      tools: 'WordPress · Elementor · UI/UX Design · Responsive Web Design',
-      summary: 'A modern, responsive website redesign for MAAC KPHB showcasing creative courses and student opportunities.',
-      overview: 'MAAC KPHB (Maya Academy of Advanced Creativity) is a premier training institute for 3D Animation, VFX, Gaming, and Graphic Design. The redesign focused on crafting a vibrant, visually captivating digital experience that showcases creative course offerings, student showreels, and career opportunities.',
-      objective: 'Showcase specialized creative industry courses, present student artwork and showreels dynamically, and streamline inquiry submissions for free demo classes and admissions.',
-      designApproach: 'Created a high-energy visual experience featuring bold typography, dark cinematic layouts, vibrant accent colors, and clear category segmentation for Animation, VFX, Gaming, and Design courses.',
+      domain: 'maackphb.com',
+      role: 'Web Design & WordPress Redesign',
+      tools: 'WordPress · Elementor · Responsive Web Design',
+      summary: 'Animation, VFX, gaming, and multimedia training institute website built around structured course tracks and direct inquiry paths.',
+      designChallenge: 'Organize specialized 3D Animation, VFX, Gaming, and Multimedia programs into scannable dropdown paths while keeping demo/batch inquiries immediately accessible on desktop and mobile.',
       keyFeatures: [
-        'Specialized Course Tracks (3D Animation, VFX, Gaming, Graphic Design)',
-        'Student Portfolio & Artwork Showcase Galleries',
-        'Free Demo Class Booking & Scholarship Inquiry Forms',
-        'Career Placement Track Record & Alumni Success Highlights'
+        'Structured Courses dropdown covering Animation, VFX, Gaming, and Multimedia tracks',
+        '3D character hero spotlighting career pathways with a direct Explore Courses CTA',
+        'Persistent New Batches & WhatsApp Channel tabs plus a mobile Call/Chat/Location bar'
       ],
-      responsiveDesign: 'Fully responsive design adapting fluidly from high-resolution desktop monitors to smartphones, maintaining visual richness without sacrificing mobile page speed.',
-      outcome: 'An engaging, modern digital portal that captures the creative energy of MAAC KPHB and guides aspiring artists seamlessly toward course enrollment.',
-      image: './images/maac-kphb.jpg',
-      imageWebp: './images/maac-kphb.webp',
+      image: './images/projects/maac-kphb.webp',
+      mobileImage: './images/projects/maac-kphb-mobile.webp',
       liveUrl: 'https://maackphb.com/',
       nextId: 'maynu-clinics',
       nextTitle: 'MAYNU CLINICS'
@@ -698,31 +637,32 @@
   const modalCloseBtn = document.getElementById('project-modal-close') || document.querySelector('.modal-close-btn');
   let lastModalTrigger = null;
 
-  function renderCaseStudyPreview(project) {
-    if (project.image) {
-      return `
-        <picture>
-          <source srcset="${project.imageWebp || project.image}" type="image/webp">
-          <img src="${project.image}" alt="${project.title} — Case Study Preview" loading="lazy" />
-        </picture>
-      `;
-    }
-    const cover = project.cover || {};
+  function renderCaseStudyShowcase(project) {
+    const hasMobile = Boolean(project.mobileImage);
+    const showcaseClass = hasMobile ? 'case-study-showcase case-study-showcase--with-mobile' : 'case-study-showcase';
     return `
-      <div class="project-text-cover project-text-cover--modal" role="img" aria-label="${project.title} branded cover">
-        <div class="project-text-cover-top">
-          <span class="project-text-cover-tag">${cover.tag || `${project.number} · ${project.type}`}</span>
-          <span class="project-text-cover-domain">${cover.domain || ''}</span>
+      <div class="${showcaseClass}">
+        <div class="browser-frame browser-frame--modal">
+          <div class="browser-frame-bar" aria-hidden="true">
+            <div class="browser-frame-dots"><span></span><span></span><span></span></div>
+            <div class="browser-frame-url">${project.domain}</div>
+          </div>
+          <div class="browser-frame-viewport">
+            <img src="${project.image}" alt="${project.title} — Desktop Homepage Screenshot" loading="lazy" />
+          </div>
         </div>
-        <div class="project-text-cover-body">
-          <p class="project-text-cover-title">${cover.title || project.title}</p>
-          <p class="project-text-cover-subtitle">${cover.subtitle || project.summary}</p>
-        </div>
-        <div class="project-text-cover-footer">
-          <span>${cover.footerLeft || 'CASE STUDY'}</span>
-          <span>${cover.footerRight || 'PORTFOLIO PROJECT'}</span>
-        </div>
+        ${hasMobile ? `
+          <div class="case-study-mobile-panel">
+            <div class="mobile-frame">
+              <div class="mobile-frame-notch" aria-hidden="true"></div>
+              <div class="mobile-frame-viewport">
+                <img src="${project.mobileImage}" alt="${project.title} — Mobile Homepage Screenshot" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        ` : ''}
       </div>
+      ${project.captureNote ? `<p class="case-study-capture-note">${project.captureNote}</p>` : ''}
     `;
   }
 
@@ -751,79 +691,63 @@
             </div>
             <span class="case-study-badge">Case Study</span>
           </div>
-          <h2 id="project-modal-title" class="case-study-title" tabindex="-1">${project.title}</h2>
-          <p class="case-study-summary">${project.summary}</p>
+          <div class="case-study-header-row">
+            <div class="case-study-header-main">
+              <h2 id="project-modal-title" class="case-study-title" tabindex="-1">${project.title}</h2>
+              <p class="case-study-summary">${project.summary}</p>
+            </div>
+            <div class="case-study-header-cta">
+              <a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="case-study-live-btn">
+                <span>VISIT LIVE WEBSITE</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </a>
+            </div>
+          </div>
         </div>
 
-        <!-- 2. LARGE PROJECT PREVIEW -->
-        <div class="case-study-preview">
-          ${renderCaseStudyPreview(project)}
-        </div>
+        <!-- 2. LARGE WEBSITE SCREENSHOTS -->
+        ${renderCaseStudyShowcase(project)}
 
-        <!-- 3. PROJECT OVERVIEW -->
-        <div class="case-study-section">
-          <h3 class="case-study-heading">01 / PROJECT OVERVIEW</h3>
-          <p class="case-study-body">${project.overview}</p>
-        </div>
-
-        <!-- 4. ROLE + TOOLS -->
+        <!-- 3. CONFIRMED ROLE + TOOLS -->
         <div class="case-study-meta-grid">
           <div class="case-study-meta-box">
-            <span class="case-study-meta-label">ROLE</span>
+            <span class="case-study-meta-label">CONFIRMED ROLE</span>
             <p class="case-study-meta-value">${project.role}</p>
           </div>
           <div class="case-study-meta-box">
-            <span class="case-study-meta-label">TOOLS / TECHNOLOGIES</span>
+            <span class="case-study-meta-label">TOOLS</span>
             <p class="case-study-meta-value">${project.tools}</p>
           </div>
         </div>
 
-        <!-- 5. PROJECT OBJECTIVE -->
+        <!-- 4. THE DESIGN CHALLENGE -->
         <div class="case-study-section">
-          <h3 class="case-study-heading">02 / PROJECT OBJECTIVE</h3>
-          <p class="case-study-body">${project.objective}</p>
+          <h3 class="case-study-heading">01 / DESIGN CHALLENGE</h3>
+          <p class="case-study-body">${project.designChallenge}</p>
         </div>
 
-        <!-- 6. DESIGN APPROACH -->
+        <!-- 5. SPECIFIC FEATURES -->
         <div class="case-study-section">
-          <h3 class="case-study-heading">03 / DESIGN APPROACH</h3>
-          <p class="case-study-body">${project.designApproach}</p>
-        </div>
-
-        <!-- 7. KEY FEATURES -->
-        <div class="case-study-section">
-          <h3 class="case-study-heading">04 / KEY FEATURES</h3>
-          <div class="case-study-features-grid">
+          <h3 class="case-study-heading">02 / SPECIFIC FEATURES</h3>
+          <div class="case-study-features-grid case-study-features-grid--compact">
             ${project.keyFeatures.map((feat) => `
               <div class="case-study-feature-item">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 <span>${feat}</span>
               </div>
             `).join('')}
           </div>
         </div>
 
-        <!-- 8. RESPONSIVE DESIGN -->
-        <div class="case-study-section">
-          <h3 class="case-study-heading">05 / RESPONSIVE DESIGN</h3>
-          <p class="case-study-body">${project.responsiveDesign}</p>
-        </div>
-
-        <!-- 9. PROJECT OUTCOME -->
-        <div class="case-study-section">
-          <h3 class="case-study-heading">06 / PROJECT OUTCOME</h3>
-          <p class="case-study-body">${project.outcome}</p>
-        </div>
-
-        <!-- 10 & 11. ACTIONS (NEXT PROJECT + VISIT LIVE WEBSITE) -->
+        <!-- 6. ACTIONS (NEXT PROJECT + VISIT LIVE WEBSITE) -->
         <div class="case-study-actions">
           <button data-next-project="${project.nextId}" class="case-study-next-btn">
             <span>NEXT PROJECT (${project.nextTitle})</span>
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </button>
           <a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="case-study-live-btn">
             <span>VISIT LIVE WEBSITE</span>
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
           </a>
         </div>
       </div>
