@@ -487,14 +487,46 @@
       image: './images/maynu-clinics.jpg',
       imageWebp: './images/maynu-clinics.webp',
       liveUrl: 'https://maynuclinics.com/',
+      nextId: 'psychic-mahayogi',
+      nextTitle: 'PSYCHIC MAHAYOGI'
+    },
+    'psychic-mahayogi': {
+      id: 'psychic-mahayogi',
+      title: 'PSYCHIC MAHAYOGI',
+      type: 'WEBSITE DESIGN',
+      number: '02',
+      color: '#168BFF',
+      role: 'UI/UX Design & Consultation Web Development',
+      tools: 'UI/UX Design · Zodiac Motion · Horoscope Selector · WhatsApp Integration · Responsive Web Design',
+      summary: 'An immersive Vedic astrology and spiritual consultation website featuring an animated zodiac hero, horoscope selector, and instant WhatsApp booking.',
+      overview: 'Psychic Mahayogi required a distinctive digital presence for Vedic astrology, horoscope readings, Kundli analysis, relationship guidance, and spiritual healing. The site pairs an atmospheric celestial presentation with intuitive sign selection and direct WhatsApp consultation booking.',
+      objective: 'Captivate visitors from the first fold with an animated zodiac hero, simplify horoscope and service discovery, and convert inquiries directly through one-tap WhatsApp booking.',
+      designApproach: 'Designed a dark, celestial-inspired visual hierarchy anchored by an animated zodiac wheel hero, clear horoscope selector controls, and high-visibility WhatsApp booking CTAs across every consultation section.',
+      keyFeatures: [
+        'Animated Zodiac Hero with Celestial Motion',
+        'Interactive Horoscope Selector for Sign-Based Discovery',
+        'One-Tap WhatsApp Booking & Direct Consultation Flow',
+        'Dedicated Service Sections for Readings & Spiritual Healing'
+      ],
+      responsiveDesign: 'Built for smooth mobile and desktop viewing so the animated zodiac hero, horoscope selector controls, and WhatsApp booking buttons remain responsive and effortless to tap on smartphones.',
+      outcome: 'A visually engaging astrology portal that guides visitors from interactive zodiac exploration straight into confirmed WhatsApp consultation bookings.',
+      cover: {
+        tag: '02 · VEDIC ASTROLOGY',
+        domain: 'psychicmahayogi.com',
+        title: 'PSYCHIC MAHAYOGI',
+        subtitle: 'Animated zodiac hero, interactive horoscope selector, and direct WhatsApp consultation booking.',
+        footerLeft: 'SPIRITUAL GUIDANCE',
+        footerRight: 'ASTROLOGY PORTAL'
+      },
+      liveUrl: 'https://psychicmahayogi.com/',
       nextId: 'onclick-digital',
-      nextTitle: 'ONCLICK DIGITAL'
+      nextTitle: 'ONCLICK DIGITAL MARKETING'
     },
     'onclick-digital': {
       id: 'onclick-digital',
-      title: 'ONCLICK DIGITAL',
+      title: 'ONCLICK DIGITAL MARKETING',
       type: 'WEBSITE REDESIGN',
-      number: '02',
+      number: '03',
       color: '#168BFF',
       role: 'Web Design & Agency Brand Redesign',
       tools: 'WordPress · Elementor · Figma · UI/UX Design · CSS',
@@ -513,19 +545,109 @@
       image: './images/onclick-digital.jpg',
       imageWebp: './images/onclick-digital.webp',
       liveUrl: 'https://onclickdigitalmarketing.com/',
+      nextId: 'psychic-astrologer-vijay',
+      nextTitle: 'PSYCHIC ASTROLOGER VIJAY'
+    },
+    'psychic-astrologer-vijay': {
+      id: 'psychic-astrologer-vijay',
+      title: 'PSYCHIC ASTROLOGER VIJAY',
+      type: 'WEBSITE DESIGN',
+      number: '04',
+      color: '#168BFF',
+      role: 'UI/UX Design & Consultation Website',
+      tools: 'UI/UX Design · Interactive Zodiac Cards · Enquiry & WhatsApp Flows · Responsive Web Design',
+      summary: 'A credibility-driven astrology consultation platform highlighting the practitioner profile, recognition, interactive zodiac cards, and separate enquiry and WhatsApp actions.',
+      overview: 'Psychic Astrologer Vijay offers Vedic astrology, psychic readings, tarot, palm reading, and spiritual guidance. The website was designed to foreground practitioner credibility while letting visitors explore zodiac signs interactively and choose their preferred contact channel.',
+      objective: 'Build personal trust through a clear practitioner profile and recognition section, encourage exploration with interactive zodiac cards, and keep formal enquiries separate from instant WhatsApp outreach.',
+      designApproach: 'Structured an authoritative layout combining a prominent practitioner profile and recognition showcase with interactive zodiac cards and clearly separated Enquiry and WhatsApp action buttons.',
+      keyFeatures: [
+        'Dedicated Practitioner Profile & Experience Overview',
+        'Recognition Section Highlighting Awards & Client Trust',
+        'Interactive Zodiac Cards for Sign-Level Exploration',
+        'Separate Enquiry Form & Direct WhatsApp Action Flows'
+      ],
+      responsiveDesign: 'Engineered with responsive card grids and clear touch spacing so interactive zodiac cards, recognition highlights, and separate enquiry/WhatsApp buttons work seamlessly across mobile and desktop.',
+      outcome: 'A trustworthy, well-organized spiritual advisory website that highlights practitioner authority and gives prospective clients clear, separate enquiry and WhatsApp contact paths.',
+      cover: {
+        tag: '04 · SPIRITUAL ADVISORY',
+        domain: 'psychicastrologervijay.com',
+        title: 'PSYCHIC ASTROLOGER VIJAY',
+        subtitle: 'Practitioner profile, recognition showcase, interactive zodiac cards, and separate enquiry & WhatsApp actions.',
+        footerLeft: 'JYOTISH & TAROT',
+        footerRight: 'CONSULTATION PORTAL'
+      },
+      liveUrl: 'https://psychicastrologervijay.com/',
+      nextId: 'jbk-academy',
+      nextTitle: 'JBK ACADEMY'
+    },
+    'jbk-academy': {
+      id: 'jbk-academy',
+      title: 'JBK ACADEMY',
+      type: 'WEBSITE REDESIGN',
+      number: '05',
+      color: '#168BFF',
+      role: 'Web Design & Main Academy Portal Redesign',
+      tools: 'WordPress · Elementor · UI/UX Design · Course Architecture · Responsive Web Design',
+      summary: 'Main academy web portal featuring structured course categories and intuitive navigation for online learning.',
+      overview: 'JBK Academy required a unified flagship website at jbkacademy.in to present its full catalog of accounting, finance, data analytics, software development, and digital marketing training programs. The redesign organizes courses into clear categories with dedicated navigation for online learning and career pathways.',
+      objective: 'Replace fragmented program discovery with structured course categories and clear navigation for online learning, helping students quickly find relevant certifications and enroll.',
+      designApproach: 'Crafted an accessible educational architecture featuring scannable course category hubs, dedicated online learning navigation menus, program comparison clarity, and direct counseling CTAs.',
+      keyFeatures: [
+        'Structured Course Categories Across Finance, Analytics & IT',
+        'Dedicated Navigation Pathways for Online Learning Programs',
+        'Clear Program Overviews & Career-Focused Curriculum Tracks',
+        'Streamlined Demo Session & Counseling Inquiry Flows'
+      ],
+      responsiveDesign: 'Optimized for students browsing on mobile and desktop so course category filters, online learning navigation menus, and enrollment actions stay clear on every screen.',
+      outcome: 'A cohesive main academy portal that streamlines course discovery across disciplines and makes online learning navigation effortless for prospective students.',
+      cover: {
+        tag: '05 · EDTECH & TRAINING',
+        domain: 'jbkacademy.in',
+        title: 'JBK ACADEMY',
+        subtitle: 'Structured course categories and intuitive navigation for online learning across finance, analytics, and software tracks.',
+        footerLeft: 'ONLINE LEARNING',
+        footerRight: 'COURSE CATEGORIES'
+      },
+      liveUrl: 'https://jbkacademy.in/',
+      nextId: 'smake',
+      nextTitle: 'SMAKE'
+    },
+    'smake': {
+      id: 'smake',
+      title: 'SMAKE',
+      type: 'E-COMMERCE WEBSITE',
+      number: '06',
+      color: '#168BFF',
+      role: 'E-Commerce Web Design & Development',
+      tools: 'WordPress · WooCommerce · Figma · UI/UX Design · Responsive Web Design',
+      summary: 'A sleek, visual-first e-commerce shopping experience featuring high-impact product showcases and intuitive flows.',
+      overview: 'SMAKE is an online bakery and gourmet storefront offering freshly baked cookies, breads, brownies, cupcakes, and desserts. The objective was to build a visually engaging digital storefront that elevates product presentation, simplifies category browsing, and provides a smooth, frictionless purchasing journey.',
+      objective: 'Create an attractive, brand-aligned e-commerce store that showcases baked goods and desserts with high visual impact and delivers an effortless checkout flow.',
+      designApproach: 'Applied a warm, product-centric aesthetic with rich food photography, clean typography, intuitive category navigation, and smooth add-to-cart interactions for maximum shopping convenience.',
+      keyFeatures: [
+        'High-Resolution Product Showcases & Category Galleries',
+        'Organized Explore-by-Category Browsing (Breads, Cupcakes, Cookies & Desserts)',
+        'Streamlined Shopping Cart & Smooth Checkout Funnel',
+        'Mobile-Optimized Product Search & Navigation Drawer'
+      ],
+      responsiveDesign: 'Engineered for smooth handheld shopping with thumb-friendly touch targets, responsive product grids, and rapid image loading across all mobile devices.',
+      outcome: 'A polished, modern e-commerce storefront that strengthens brand presence and provides customers with an enjoyable, intuitive shopping experience.',
+      image: './images/smake.jpg',
+      imageWebp: './images/smake.webp',
+      liveUrl: 'https://smake.in/',
       nextId: 'jbk-it',
-      nextTitle: 'JBK IT'
+      nextTitle: 'JBK IT TECHNOLOGIES'
     },
     'jbk-it': {
       id: 'jbk-it',
-      title: 'JBK IT',
+      title: 'JBK IT TECHNOLOGIES',
       type: 'WEBSITE REDESIGN',
-      number: '03',
+      number: '07',
       color: '#168BFF',
       role: 'Web Design & Educational Portal Redesign',
       tools: 'WordPress · Elementor · Figma · UI/UX Design · Responsive Web Design',
-      summary: 'A structured career training & certification portal for JBK Technologies featuring comprehensive course roadmaps.',
-      overview: 'JBK IT (JBK Technologies) provides specialized professional training in Tally Prime, GST, SAP FICO, and Advanced Accounting. The redesign focused on transforming their portal into a structured, student-friendly platform where learners can explore curriculum details, understand certification paths, and easily register for demo sessions.',
+      summary: 'A structured training institute & career education website for JBK Technologies featuring comprehensive course roadmaps.',
+      overview: 'JBK IT Technologies provides specialized professional training in Tally Prime, GST, SAP FICO, and Advanced Accounting. The redesign focused on transforming their portal into a structured, student-friendly platform where learners can explore curriculum details, understand certification paths, and easily register for demo sessions.',
       objective: 'Streamline course exploration for students and job-seekers, showcase practical training benefits and placement assistance, and make admission counseling inquiries effortless.',
       designApproach: 'Constructed an intuitive educational hierarchy with clear course categorization, distinct module breakdowns, prominent faculty highlights, and one-click WhatsApp and call consultation triggers.',
       keyFeatures: [
@@ -539,58 +661,6 @@
       image: './images/jbk-it.jpg',
       imageWebp: './images/jbk-it.webp',
       liveUrl: 'https://jbkittechnologies.com/',
-      nextId: 'smake',
-      nextTitle: 'SMAKE'
-    },
-    'smake': {
-      id: 'smake',
-      title: 'SMAKE',
-      type: 'E-COMMERCE WEBSITE',
-      number: '04',
-      color: '#168BFF',
-      role: 'E-Commerce Web Design & Development',
-      tools: 'WordPress · WooCommerce · Figma · UI/UX Design · Responsive Web Design',
-      summary: 'A sleek, visual-first e-commerce shopping experience for custom apparel and lifestyle merchandise.',
-      overview: 'SMAKE is a contemporary fashion and custom merchandise brand. The objective was to build a visually engaging digital storefront that elevates product presentation, simplifies size and color variant selection, and provides a smooth, frictionless purchasing journey.',
-      objective: 'Create an attractive, brand-aligned e-commerce store that showcases merchandise with high visual impact and delivers an effortless checkout flow.',
-      designApproach: 'Applied a minimalist, product-centric aesthetic with large imagery, clean typography, intuitive category filtering, and sticky add-to-cart interactions for maximum shopping convenience.',
-      keyFeatures: [
-        'High-Resolution Product Showcases & Gallery Views',
-        'Interactive Size, Color, and Variant Selection Matrix',
-        'Streamlined Shopping Cart & Smooth Checkout Funnel',
-        'Mobile-Optimized Product Filter & Navigation Drawer'
-      ],
-      responsiveDesign: 'Engineered for smooth handheld shopping with thumb-friendly touch targets, responsive product grids, and rapid image loading across all mobile devices.',
-      outcome: 'A polished, modern e-commerce storefront that strengthens brand presence and provides customers with an enjoyable, intuitive shopping experience.',
-      image: './images/smake.jpg',
-      imageWebp: './images/smake.webp',
-      liveUrl: 'https://smake.in/',
-      nextId: 'jbk-academy',
-      nextTitle: 'JBK ACADEMY – MARATHAHALLI'
-    },
-    'jbk-academy': {
-      id: 'jbk-academy',
-      title: 'JBK ACADEMY – MARATHAHALLI',
-      type: 'WEBSITE REDESIGN',
-      number: '05',
-      color: '#168BFF',
-      role: 'Web Design & Educational Portal Redesign',
-      tools: 'WordPress · Elementor · Figma · UI/UX Design · Responsive Web Design',
-      summary: 'A comprehensive campus portal for JBK Academy in Marathahalli featuring interactive training roadmaps.',
-      overview: 'JBK Academy’s Marathahalli campus in Bengaluru required a dedicated digital portal to connect students with classroom and online software training, practical workshops, and career coaching programs. The project focused on structured branch navigation, course roadmaps, and clear batch timings.',
-      objective: 'Deliver a transparent, informative campus portal that enables students to discover IT courses, review batch schedules, and connect with academic counselors.',
-      designApproach: 'Designed a structured, accessible layout with modular course cards, easy-to-read batch schedules, student project displays, and direct admission inquiry triggers.',
-      keyFeatures: [
-        'Campus-Specific Course Schedule & Training Roadmaps',
-        'Student Project Showcases & Career Placement Highlights',
-        'Quick Demo Session Registration & Counseling Triggers',
-        'Campus Location Map, Facility Tour & Contact Info'
-      ],
-      responsiveDesign: 'Built for consistent cross-device performance ensuring curriculum overviews and enrollment forms remain easily readable and accessible across mobile and desktop.',
-      outcome: 'A modern, reliable academic portal that empowers students to evaluate career training options and connect directly with campus counselors.',
-      image: './images/jbk-academy.jpg',
-      imageWebp: './images/jbk-academy.webp',
-      liveUrl: 'https://jbkacademy.in/marathahalli/',
       nextId: 'maac-kphb',
       nextTitle: 'MAAC KPHB'
     },
@@ -598,7 +668,7 @@
       id: 'maac-kphb',
       title: 'MAAC KPHB',
       type: 'WEBSITE REDESIGN',
-      number: '06',
+      number: '08',
       color: '#168BFF',
       role: 'Web Design & UI/UX Redesign',
       tools: 'WordPress · Elementor · UI/UX Design · Responsive Web Design',
@@ -625,11 +695,50 @@
   const modal = document.getElementById('project-modal');
   const modalContent = document.getElementById('project-modal-content');
   const modalBackdrop = document.querySelector('.project-modal-backdrop');
-  const modalCloseBtn = document.querySelector('.modal-close-btn');
+  const modalCloseBtn = document.getElementById('project-modal-close') || document.querySelector('.modal-close-btn');
+  let lastModalTrigger = null;
 
-  function openProjectModal(projectId) {
+  function renderCaseStudyPreview(project) {
+    if (project.image) {
+      return `
+        <picture>
+          <source srcset="${project.imageWebp || project.image}" type="image/webp">
+          <img src="${project.image}" alt="${project.title} — Case Study Preview" loading="lazy" />
+        </picture>
+      `;
+    }
+    const cover = project.cover || {};
+    return `
+      <div class="project-text-cover project-text-cover--modal" role="img" aria-label="${project.title} branded cover">
+        <div class="project-text-cover-top">
+          <span class="project-text-cover-tag">${cover.tag || `${project.number} · ${project.type}`}</span>
+          <span class="project-text-cover-domain">${cover.domain || ''}</span>
+        </div>
+        <div class="project-text-cover-body">
+          <p class="project-text-cover-title">${cover.title || project.title}</p>
+          <p class="project-text-cover-subtitle">${cover.subtitle || project.summary}</p>
+        </div>
+        <div class="project-text-cover-footer">
+          <span>${cover.footerLeft || 'CASE STUDY'}</span>
+          <span>${cover.footerRight || 'PORTFOLIO PROJECT'}</span>
+        </div>
+      </div>
+    `;
+  }
+
+  function openProjectModal(projectId, triggerEl) {
     const project = projectData[projectId];
     if (!project || !modal || !modalContent) return;
+
+    const wasOpen = modal.classList.contains('is-open');
+    if (triggerEl) {
+      lastModalTrigger = triggerEl;
+    } else if (!wasOpen) {
+      const active = document.activeElement;
+      if (active && active !== document.body) {
+        lastModalTrigger = active;
+      }
+    }
 
     modalContent.innerHTML = `
       <div class="project-case-study">
@@ -642,16 +751,13 @@
             </div>
             <span class="case-study-badge">Case Study</span>
           </div>
-          <h2 class="case-study-title">${project.title}</h2>
+          <h2 id="project-modal-title" class="case-study-title" tabindex="-1">${project.title}</h2>
           <p class="case-study-summary">${project.summary}</p>
         </div>
 
         <!-- 2. LARGE PROJECT PREVIEW -->
         <div class="case-study-preview">
-          <picture>
-            <source srcset="${project.imageWebp}" type="image/webp">
-            <img src="${project.image}" alt="${project.title} — Case Study Preview" loading="lazy" />
-          </picture>
+          ${renderCaseStudyPreview(project)}
         </div>
 
         <!-- 3. PROJECT OVERVIEW -->
@@ -741,13 +847,30 @@
     if (dialog) dialog.scrollTop = 0;
 
     modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+
+    if (!wasOpen && modalCloseBtn) {
+      modalCloseBtn.focus({ preventScroll: true });
+    } else {
+      const modalTitle = document.getElementById('project-modal-title');
+      if (modalTitle) {
+        modalTitle.focus({ preventScroll: true });
+      } else if (modalCloseBtn) {
+        modalCloseBtn.focus({ preventScroll: true });
+      }
+    }
   }
 
   function closeProjectModal() {
     if (!modal) return;
     modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    if (lastModalTrigger && typeof lastModalTrigger.focus === 'function' && document.contains(lastModalTrigger)) {
+      lastModalTrigger.focus();
+    }
+    lastModalTrigger = null;
   }
 
   if (modalCloseBtn) {
@@ -766,6 +889,20 @@
       if (mobileMenu && mobileMenu.classList.contains('is-open')) {
         closeMobileMenu();
       }
+    } else if (e.key === 'Tab' && modal && modal.classList.contains('is-open')) {
+      const focusable = Array.from(
+        modal.querySelectorAll('button:not([disabled]), a[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')
+      ).filter((el) => el.offsetParent !== null);
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey && (document.activeElement === first || !modal.contains(document.activeElement))) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && (document.activeElement === last || !modal.contains(document.activeElement))) {
+        e.preventDefault();
+        first.focus();
+      }
     }
   });
 
@@ -779,13 +916,13 @@
     if (exploreBtn) {
       exploreBtn.addEventListener('click', (e) => {
         e.preventDefault();
-        openProjectModal(projectId);
+        openProjectModal(projectId, exploreBtn);
       });
     }
 
     if (imageContainer) {
       imageContainer.addEventListener('click', () => {
-        openProjectModal(projectId);
+        openProjectModal(projectId, exploreBtn || imageContainer);
       });
     }
   });

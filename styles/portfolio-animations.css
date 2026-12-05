@@ -653,6 +653,174 @@ div[id] {
   transform: scale(1.02);
 }
 
+/* Branded Text Cover for projects without a verified local screenshot */
+.project-text-cover {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.25rem 1.35rem;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 85% 18%, rgba(22, 139, 255, 0.24), transparent 52%),
+    radial-gradient(circle at 12% 88%, rgba(61, 165, 255, 0.14), transparent 48%),
+    linear-gradient(135deg, #030b17 0%, #071a2f 55%, #0b2646 100%);
+  color: #f0f5ff;
+  overflow: hidden;
+  transition: transform 0.65s var(--anim-ease-out-expo);
+  will-change: transform;
+}
+
+.project-text-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(61, 165, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(61, 165, 255, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+.project-card:hover .project-text-cover {
+  transform: scale(1.02);
+}
+
+.project-text-cover--modal,
+.case-study-preview .project-text-cover,
+.project-card:hover .project-text-cover--modal {
+  transform: none;
+}
+
+.project-text-cover--modal {
+  padding: 1.75rem 2rem;
+}
+
+.project-text-cover-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.project-text-cover-tag {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.625rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #3da5ff;
+  font-weight: 700;
+}
+
+.project-text-cover-domain {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.625rem;
+  letter-spacing: 0.08em;
+  color: rgba(240, 245, 255, 0.78);
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(61, 165, 255, 0.28);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 65%;
+}
+
+.project-text-cover-body {
+  position: relative;
+  z-index: 1;
+  margin: auto 0;
+  padding: 0.4rem 0;
+}
+
+.project-text-cover-title {
+  font-family: "Plus Jakarta Sans", "Outfit", sans-serif;
+  font-size: clamp(1.1rem, 2.2vw, 1.65rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: #ffffff;
+  margin: 0 0 0.45rem 0;
+}
+
+.project-text-cover--modal .project-text-cover-title {
+  font-size: clamp(1.35rem, 3vw, 2.35rem);
+  margin-bottom: 0.65rem;
+}
+
+.project-text-cover-subtitle {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(0.75rem, 1.05vw, 0.875rem);
+  line-height: 1.45;
+  color: rgba(240, 245, 255, 0.74);
+  margin: 0;
+  max-width: 44ch;
+}
+
+.project-text-cover--modal .project-text-cover-subtitle {
+  font-size: clamp(0.85rem, 1.35vw, 1rem);
+  max-width: 56ch;
+}
+
+.project-text-cover-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(240, 245, 255, 0.5);
+}
+
+@media (max-width: 480px) {
+  .project-text-cover {
+    padding: 0.85rem 1rem;
+  }
+
+  .project-text-cover--modal {
+    padding: 1.05rem 1.15rem;
+  }
+
+  .project-text-cover-top {
+    flex-wrap: wrap;
+    gap: 0.35rem 0.5rem;
+  }
+
+  .project-text-cover-tag,
+  .project-text-cover-footer {
+    font-size: 0.54rem;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+  }
+
+  .project-text-cover-domain {
+    font-size: 0.54rem;
+    letter-spacing: 0.02em;
+    padding: 0.2rem 0.5rem;
+    max-width: 100%;
+  }
+
+  .project-text-cover-title {
+    font-size: 1.05rem;
+  }
+
+  .project-text-cover-subtitle {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
 .project-card-overlay {
   transition: background-color 0.35s ease;
   pointer-events: none;
@@ -2803,6 +2971,7 @@ nav.is-scrolled {
   }
 
   .project-card-image,
+  .project-text-cover,
   .hero-character-img,
   .about-portrait-card,
   .about-portrait-img,
